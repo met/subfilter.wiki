@@ -11,7 +11,9 @@
 
 ## Filters - how it works
 
-Basic filters works in simple way. Keep words at beginning of subtitle text and delete words at the end. How many words are deleted depends whether you choose difficult or easy filter. In future there may be more filters with different logic. You can even write you custom filters.
+General filters in this extension works in simple way. They keep words at beginning of subtitle text and delete words at the end. How many words are deleted depends whether you choose difficult or easy filter.
+In future there may be more filters with different logic. Some of them may be even language specific.
+You can even write you custom filters. 😀
 
 ## Custom filters
 
