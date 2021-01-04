@@ -20,3 +20,13 @@ You can even write you custom filters. 😀
 Yes, you can write your custom filters. In custom filters you specify what exactly happens with subtitles before they are displays. You need to know JavaScript programming to do this.
 
 For now you can do this only in extension version that is downloaded directly from GitHub here. You need to edit file `custom_filters.js` and write your filter there. In future there could be some user inteface for this, to make is easier.
+
+## Enable more languages on Netflix
+
+Some movies have only one language and others have more of them. Usually movies produced by Netflix itself contain many languages. But by default Netflix shows you only some of them. You can select which languages you prefere on Netflix profile page.
+
+Go on https://www.netflix.com/YourAccount scroll down to *Profile & Parental controls*, select your profile and choose *Language - change*.
+
+If this doesn't work, you can download extension [Language Learning with Netflix](https://languagelearningwithnetflix.com/) that will unlock all available languages.
+
+The best practice is to keep only one extension for Netlix switched on and switch off the others. Because these browser extensions can interfere with each other. But until now Subfilter for Netflix and Language Learning with Netflix works pretty well together.
