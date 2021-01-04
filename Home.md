@@ -25,7 +25,7 @@ For now you can do this only in extension version that is downloaded directly fr
 
 Some movies have only one language and others have more of them. Usually movies produced by Netflix itself contain many languages. But by default Netflix shows you only some of them. You can select which languages you prefere on Netflix profile page.
 
-Go on https://www.netflix.com/YourAccount scroll down to *Profile & Parental controls*, select your profile and choose *Language - change*.
+Go on your Netflix profile page https://www.netflix.com/YourAccount , scroll down to *Profile & Parental controls*, select your profile and choose *Language - change*.
 
 If this doesn't work, you can download extension [Language Learning with Netflix](https://languagelearningwithnetflix.com/) that will unlock all available languages.
 
