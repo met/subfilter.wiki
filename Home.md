@@ -1,4 +1,4 @@
-# Subfilter for Netflix wiki!
+# Subfilter for Netflix wiki! Improve your language learning.
 
 ## Install Subfilter
 * [Subfilter for Google Chrome](https://chrome.google.com/webstore/detail/subfilter-for-netflix/knglefkdmonaaodmfkipllpnjhoaelmn)
