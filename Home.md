@@ -1,4 +1,8 @@
-# Subfilter for Netflix wiki! Improve your language learning.
+# Subfilter for Netflix wiki!
+
+## Improve your language learning
+
+With Subfilter you can improve your listening skills. Watch movies with Subfilter every day and you can feel results in 1-2 weeks.
 
 ## Install Subfilter
 * [Subfilter for Google Chrome](https://chrome.google.com/webstore/detail/subfilter-for-netflix/knglefkdmonaaodmfkipllpnjhoaelmn)
