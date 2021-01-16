@@ -52,6 +52,7 @@ There is also [online version for filtering SRT files](https://subfilter.met.cz/
 ## About author
 
 My name is Martin Hassman, I am programmer and language lover that lives in Prague, Czech Republic.
+If you want to contact me, you can find my email on [profile page](https://github.com/met) or use [public discussions](https://github.com/met/subfilter/discussions) (you can write in English, Spanish or Czech).
 
 ### Why I created Subfilter
 
