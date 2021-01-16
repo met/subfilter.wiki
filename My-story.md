@@ -18,11 +18,11 @@ During Christmas vacation, I have been relaxing alone at home. There were no fri
 
 ## Power of Open Source
 
-Luckily, there were many free open-sourced applications improving Netflix for language learning. I didn't have to start from scratch. I just could take the work of someone else, build on it, and make my idea a reality. In the same way that can anyone take my work and use it for his ideas. And Subfilter for Netflix was created.
+Luckily, there were many free open-sourced applications improving Netflix for language learning. I didn't have to start from scratch. I just could take the work of someone else, build on it, and make my idea a reality. In the same way that can anyone take my work and use it for his ideas. And [Subfilter for Netflix](https://github.com/met/subfilter/wiki) was created.
 
-![Picture of Subfilter for Netflix application.](https://github.com/met/subfilter/raw/master/img/subfilter-ui.png)
+![Picture of Subfilter for Netflix application.](https://github.com/met/subfilter/raw/master/img/subfilter-ui-small.png)
 
-It is just a small piece of software that helps people with one small part of language learning. But I believe that his creation was a well-spent time.
+It is just a small [piece of software](https://github.com/met/subfilter) that helps people with one small part of language learning. But I believe that his creation was a well-spent time.
 
 And I hope that this is just a start. I have many ideas about how to improve Subfilter, maybe even push it on a different level. And there will be some different projects for a different part of language learning too.
 
