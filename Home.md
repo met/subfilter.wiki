@@ -8,6 +8,8 @@ With Subfilter you can improve your listening skills. Watch movies with Subfilte
 * [Subfilter for Google Chrome](https://chrome.google.com/webstore/detail/subfilter-for-netflix/knglefkdmonaaodmfkipllpnjhoaelmn)
 * [Subfilter for Mozilla Firefox](https://addons.mozilla.org/cs/firefox/addon/subfilter/)
 
+For news and older version information check [Changelog](https://github.com/met/subfilter/wiki/Changelog).
+
 ## How to use Subfilter 
 
 1. Install Subfilter for your browser (Chrome or Firefox)
