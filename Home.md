@@ -49,6 +49,18 @@ For now, you can do this only in the extension version that is downloaded direct
 
 There is also [online version for filtering SRT files](https://subfilter.met.cz/convert-srt.html) (no Netflix necessary)
 
+## Wanted - How can you participate
+There are many ways how can be this project improved and you could be part of it. I am looking especially for:
+
+- testers
+- UX designers
+- polyglots and language lovers
+- language teachers
+- learning scientists
+- NLP (natural language processing) programmers
+
+Please connect with me and stay it touch. You can do it in [Discussions](https://github.com/met/subfilter/discussions) or write me an e-mail (my email address is on my [profile page](https://github.com/met).
+
 ## About author
 
 My name is Martin Hassman, I am programmer and language lover that lives in Prague, Czech Republic.
