@@ -20,8 +20,6 @@ It is just a small piece of software that helps people with one small part of la
 
 And I hope that this is just a start. I have many ideas about how to improve Subfilter, maybe even push it on a different level. And there will be some different projects for a different part of language learning too.
 
+The year 2020 divided our world. Language learning can help people to connect. And I want [this project](https://github.com/met/subfilter) to be part of it.
+
 Martin Hassman
-
-https://github.com/met/subfilter
-
-
