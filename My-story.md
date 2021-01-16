@@ -6,7 +6,7 @@ During the crisis when people were disconnected I felt connected like never befo
 
 My motivation for learning foreign languages grew very much. I bought over 20 textbooks for around 10 languages.  Here a small example.
 
-![Photo with textbooks from Lucie Gramelova.](https://scontent-prg1-1.xx.fbcdn.net/v/t1.0-0/p180x540/128697207_10223579476332501_5481237361496784330_o.jpg?_nc_cat=101&ccb=2&_nc_sid=730e14&_nc_ohc=xeqqiN_1W1IAX-x8rsH&_nc_ht=scontent-prg1-1.xx&tp=6&oh=cefe55aceb5bf276db4c441723a99416&oe=602990EA)
+![Photo of textbooks from Lucie Gramelova.](https://user-images.githubusercontent.com/59498/104817745-5ea67900-5823-11eb-841e-1a51d8efa5c0.jpg)
 
 It looks crazy, because how can one person even learn so many languages? So I was looking for any method or application that could help me with learning. There are a lot of them. But I felt that they are not enough. I even believed that I can figure out some improvements that can make those apps better. 
 
