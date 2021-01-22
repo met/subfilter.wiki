@@ -6,6 +6,13 @@ There are many filters. Start with **General filter** and experiment with differ
 
 ![image](https://user-images.githubusercontent.com/59498/105513081-2cd55c80-5cd2-11eb-8165-b7b3863af455.png)
 
+## Difficulty
+
+![image](https://user-images.githubusercontent.com/59498/105514418-be919980-5cd3-11eb-8cdd-9234b656393e.png)
+![image](https://user-images.githubusercontent.com/59498/105514496-d23d0000-5cd3-11eb-958d-bedfbcee6c7d.png)
+![image](https://user-images.githubusercontent.com/59498/105514536-df59ef00-5cd3-11eb-8ca0-9b702f4945de.png)
+
+
 
 ## HARDCORE style
 
