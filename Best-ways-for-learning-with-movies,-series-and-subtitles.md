@@ -8,9 +8,14 @@ There are many filters. Start with **General filter** and experiment with differ
 
 ## Difficulty
 
-![image](https://user-images.githubusercontent.com/59498/105514418-be919980-5cd3-11eb-8cdd-9234b656393e.png)
-![image](https://user-images.githubusercontent.com/59498/105514496-d23d0000-5cd3-11eb-958d-bedfbcee6c7d.png)
-![image](https://user-images.githubusercontent.com/59498/105514536-df59ef00-5cd3-11eb-8ca0-9b702f4945de.png)
+### Easy difficulty
+![subtitles-easy](https://user-images.githubusercontent.com/59498/105515320-d74e7f00-5cd4-11eb-83de-6e87ddcc2c78.png)
+
+### Normal difficulty
+![subtitles-normal](https://user-images.githubusercontent.com/59498/105515323-d87fac00-5cd4-11eb-9a77-685061c5ac45.png)
+
+### Hard difficulty
+![subtitles-hard](https://user-images.githubusercontent.com/59498/105515324-d9184280-5cd4-11eb-9844-d362a1b7c04d.png)
 
 
 
