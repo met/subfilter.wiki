@@ -9,13 +9,13 @@ There are many filters. Start with **General filter** and experiment with differ
 ## Difficulty
 
 ### Easy difficulty
-![subtitles-easy](https://user-images.githubusercontent.com/59498/105515320-d74e7f00-5cd4-11eb-83de-6e87ddcc2c78.png)
+![Subtitles in easy difficulty](https://user-images.githubusercontent.com/59498/105515320-d74e7f00-5cd4-11eb-83de-6e87ddcc2c78.png)
 
 ### Normal difficulty
-![subtitles-normal](https://user-images.githubusercontent.com/59498/105515323-d87fac00-5cd4-11eb-9a77-685061c5ac45.png)
+![Subtitles in normal difficulty](https://user-images.githubusercontent.com/59498/105515323-d87fac00-5cd4-11eb-9a77-685061c5ac45.png)
 
 ### Hard difficulty
-![subtitles-hard](https://user-images.githubusercontent.com/59498/105515324-d9184280-5cd4-11eb-9844-d362a1b7c04d.png)
+![Subtitles in hard difficulty](https://user-images.githubusercontent.com/59498/105515324-d9184280-5cd4-11eb-9844-d362a1b7c04d.png)
 
 
 
@@ -23,4 +23,4 @@ There are many filters. Start with **General filter** and experiment with differ
 
 This is HARDCORE style. You are not meant to survive this. This isn't probably comfortable for watching whole movies, but it could be excellent for short hard training (5-10 minutes). There are no words in subtitles. NO WORDS. Just sentence structure with gaps.
 
-![image](https://user-images.githubusercontent.com/59498/105507374-65256c80-5ccb-11eb-9976-c024e65f0de8.png)
+![Subtitles in HARDCORE difficulty](https://user-images.githubusercontent.com/59498/105515805-6e1b3b80-5cd5-11eb-9964-f7a26cb5fe19.png)
