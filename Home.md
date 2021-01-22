@@ -5,8 +5,13 @@
 With Subfilter you can improve your listening skills. Watch movies with Subfilter every day and you can feel results in 1-2 weeks.
 
 ## Install Subfilter
+
+<a href="https://chrome.google.com/webstore/detail/subfilter-for-netflix/knglefkdmonaaodmfkipllpnjhoaelmn"><img src="https://user-images.githubusercontent.com/59498/105509797-2e9d2100-5cce-11eb-8f9c-937d3a0c4f44.png" alt="Install Subfilter for Google Chrome"></a>
+
 * [Subfilter for Google Chrome](https://chrome.google.com/webstore/detail/subfilter-for-netflix/knglefkdmonaaodmfkipllpnjhoaelmn)
 * [Subfilter for Mozilla Firefox](https://addons.mozilla.org/cs/firefox/addon/subfilter/)
+
+
 
 For news and older version information check [Changelog](https://github.com/met/subfilter/wiki/Changelog).
 
