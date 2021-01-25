@@ -3,7 +3,7 @@ All notable changes to this project will be documented in this file.
 
 ## [[0.4.0](https://github.com/met/subfilter/releases/tag/0.4.0)] - 2021-01-25
 ### Added
-- Filter for Chinese and Japanese (because general filters [don't work well](https://medium.com/me/stats/post/b6f40db5584e) with them)
+- Filter for Chinese and Japanese (because general filters [don't work well](https://hassmanm.medium.com/different-punctuation-marks-between-english-and-chinese-or-japanese-b6f40db5584e) with them)
 - HARDCORE filter (for HARDCORE learners, or just for fun)
 - Reverse general filter (still not sure about this one, but can be useful)
 - Some [useful commands](https://github.com/met/subfilter/wiki/Console-commands) accessible from JS console, e.g. `subfilter.cmds.dump()`, `subfilter.cmds.words()`, `subfilter.cmds.grep(/word/i)` - there might be UI in some later version)
