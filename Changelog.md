@@ -1,6 +1,18 @@
 # Changelog of Subfilter for Netflix
 All notable changes to this project will be documented in this file.
 
+## [0.4.0] - soon
+### Added
+- Filter for Chinese and Japanese (because general filters don't work well with them)
+- HARDCORE filter (for HARDCORE learners, or just for fun)
+- Reverse general filter (still not sure about this one, but can be useful)
+- Some useful commands accessible from JS console, e.g. subfilter.cmds.dump(), subfilter.cmds.words(), subfilter.cmds.grep(/word/i) - there might be UI in some later version)
+- Tooltip when you hover subtitle contains unfiltered text
+
+### Changes
+- Improved recognition of punctuation (eg. handle correctly question mark in Arabic)
+- UI hiding delayed
+
 ## [0.3.0] - 2021-01-16
 ### Changes
 - Order of filters is now: easy, normal, hard.
