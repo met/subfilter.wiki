@@ -1,7 +1,7 @@
 # Changelog of Subfilter for Netflix
 All notable changes to this project will be documented in this file.
 
-## [0.4.0] - soon
+## [0.4.0] - 2021-01-25
 ### Added
 - Filter for Chinese and Japanese (because general filters don't work well with them)
 - HARDCORE filter (for HARDCORE learners, or just for fun)
