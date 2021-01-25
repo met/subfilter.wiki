@@ -6,11 +6,12 @@
 
 ***
 
-  * [Home](https://github.com/met/subfilter/wiki)
+  * [Project basics](https://github.com/met/subfilter/wiki)
     * [Changelog](https://github.com/met/subfilter/wiki/Changelog)
     * [My story](https://github.com/met/subfilter/wiki/My-story)
 
 ***
+* Instructions for users
 
   * [Best ways for learning with series and subtitles](https://github.com/met/subfilter/wiki/Best-ways-for-learning-with-movies,-series-and-subtitles)
   * [Console commands](https://github.com/met/subfilter/wiki/Console-commands)
