@@ -1,4 +1,4 @@
-## Subfilter for Netflix
+## Subfilter for Netflix documentation
 
 * **Installation**
   * [Install for Chrome](https://chrome.google.com/webstore/detail/subfilter-for-netflix/knglefkdmonaaodmfkipllpnjhoaelmn)
