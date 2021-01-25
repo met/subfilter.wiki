@@ -1,3 +1,9 @@
+* **Installation**
+  * [Install Subfilter for Chrome](https://chrome.google.com/webstore/detail/subfilter-for-netflix/knglefkdmonaaodmfkipllpnjhoaelmn)
+  * [Install Subfilter for Firefox](https://addons.mozilla.org/cs/firefox/addon/subfilter/)
+
+***
+
   * [Home](https://github.com/met/subfilter/wiki)
     * [Changelog](https://github.com/met/subfilter/wiki/Changelog)
     * [My story](https://github.com/met/subfilter/wiki/My-story)
