@@ -40,28 +40,11 @@ If this doesn't work, you can download the extension [Language Learning with Net
 
 The best practice is to keep only one extension for Netflix switched on and switch off the others. Because these browser extensions can interfere with each other. But until now Subfilter for Netflix and Language Learning with Netflix works pretty well together.
 
-## Filters - how it works
-
-General filters in this extension work in a simple way. They keep words at beginning of subtitle text and delete words at the end. How many words are deleted depends on whether you choose the difficult or easy filter.
-In the future, there may be more filters with different logic. Some of them may be even language-specific.
-You can even write your custom filters. 😀
-
-## Custom filters
-
-Yes, you can write your custom filters. In custom filters, you specify what exactly happens with subtitles before they are displays. You need to know JavaScript programming to do this.
-
-For now, you can do this only in the extension version that is downloaded directly from GitHub here. You need to edit the file `custom_filters.js` and write your filter there. In the future there could be some user interface for this, to make it easier.
 
 ## Online version for filtering SRT files
 
 There is also [online version for filtering SRT files](https://subfilter.met.cz/convert-srt.html) (no Netflix necessary)
 
-
-
-## About author
-
-My name is Martin Hassman, I am programmer and language lover that lives in Prague, Czech Republic.
-If you want to contact me, you can find my email on [profile page](https://github.com/met) or use [public discussions](https://github.com/met/subfilter/discussions) (you can write in English, Spanish or Czech).
 
 ### Why I created Subfilter
 
