@@ -1,0 +1,1 @@
+My name is ***Martin Hassman***, I work in IT, love learning languages and live in Prague, Czech Republic. You can find me on [Twitter](https://twitter.com/hassmanm), [Facebook](https://www.facebook.com/martin.hassman/), [LinkedIn](https://www.linkedin.com/in/hassman/).
