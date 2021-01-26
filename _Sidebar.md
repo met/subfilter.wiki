@@ -8,10 +8,10 @@
 ***
 
   * 🏠 [Project basics](https://github.com/met/subfilter/wiki)
-    * [Changelog](https://github.com/met/subfilter/wiki/Changelog)
+    * **[Changelog](https://github.com/met/subfilter/wiki/Changelog)**
+    * [Wanted: How can you help](https://github.com/met/subfilter/wiki/Wanted:-How-can-you-help)
     * [About Author](https://github.com/met/subfilter/wiki/About-Author)
     * [My story](https://github.com/met/subfilter/wiki/My-story)
-    * [Wanted: How can you help](https://github.com/met/subfilter/wiki/Wanted:-How-can-you-help)
 
 ***
 * 📰 Instructions for users
