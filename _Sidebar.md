@@ -15,6 +15,6 @@
 ***
 * 📰 Instructions for users
 
-  * [Best ways for learning with series and subtitles](https://github.com/met/subfilter/wiki/Best-ways-for-learning-with-movies,-series-and-subtitles)
+  * [Best ways for learning](https://github.com/met/subfilter/wiki/Best-ways-for-learning-with-movies,-series-and-subtitles)
   * [Console commands](https://github.com/met/subfilter/wiki/Console-commands)
 
