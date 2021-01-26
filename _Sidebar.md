@@ -11,6 +11,7 @@
     * [Changelog](https://github.com/met/subfilter/wiki/Changelog)
     * [About Author](https://github.com/met/subfilter/wiki/About-Author)
     * [My story](https://github.com/met/subfilter/wiki/My-story)
+    * [Wanted: How can you help](https://github.com/met/subfilter/wiki/Wanted:-How-can-you-help)
 
 ***
 * 📰 Instructions for users
