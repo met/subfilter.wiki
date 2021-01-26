@@ -37,12 +37,7 @@ If this doesn't work, you can download the extension [Language Learning with Net
 
 The best practice is to keep only one extension for Netflix switched on and switch off the others. Because these browser extensions can interfere with each other. But until now Subfilter for Netflix and Language Learning with Netflix works pretty well together.
 
-
 ## Online version for filtering SRT files
 
 There is also [online version for filtering SRT files](https://subfilter.met.cz/convert-srt.html) (no Netflix necessary)
 
-
-### Why I created Subfilter
-
-Read [my story](https://github.com/met/subfilter/wiki/My-story).
