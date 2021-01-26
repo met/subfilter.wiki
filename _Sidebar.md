@@ -1,9 +1,9 @@
 ### Subfilter for Netflix wiki
 
 * **Installation**
-  * [Install for Chrome](https://chrome.google.com/webstore/detail/subfilter-for-netflix/knglefkdmonaaodmfkipllpnjhoaelmn)
-  * [Install for Firefox](https://addons.mozilla.org/cs/firefox/addon/subfilter/)
-  * [Other](https://github.com/met/subfilter/wiki/Other-versions)
+  * 👉 ***[Install for Chrome](https://chrome.google.com/webstore/detail/subfilter-for-netflix/knglefkdmonaaodmfkipllpnjhoaelmn)*** 👈
+  * 👉 ***[Install for Firefox](https://addons.mozilla.org/cs/firefox/addon/subfilter/)*** 👈
+  * [Other versions](https://github.com/met/subfilter/wiki/Other-versions)
 
 ***
 
