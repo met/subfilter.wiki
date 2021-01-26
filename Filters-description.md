@@ -2,6 +2,8 @@ Hiding part of the content in learning practice is called *[cloze test](https://
 
 Usually, a teacher creates a listening cloze for students manually. Subfilter application creates listening cloze automatically from any video with subtitles that is student watching. Because there are many useful ways how to make gaps in the subtitles, Subfilter contains more filters. Each filter represents some strategy for creating these gaps.
 
+## Filter list
+
 There are these filter in Subfilter for Netflix (0.4.0):
 
 - nofilter
@@ -33,3 +35,7 @@ The reverse filter is an experiment with a different strategy of making gaps. It
 ### Chinese/Japanese filter
 
 General filters don't work well for some languages. For Chinese, Japanese, and Thai as far as I know. This filter is designed especially for those languages. There is only one difficulty setting now. I do not know those languages and it is hard for me to test more options here. If you know these languages or if you are learning them, please connect with me and we can make more filters with different difficulties.
+
+## Future development
+
+I want to experiment with more different filters and methods for making gaps. If you have your own idea, you can try to make your own [custom filter](https://github.com/met/subfilter/wiki/Custom-filters).
