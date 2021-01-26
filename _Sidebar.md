@@ -9,6 +9,7 @@
 
   * 🏠 [Project basics](https://github.com/met/subfilter/wiki)
     * [Changelog](https://github.com/met/subfilter/wiki/Changelog)
+    * [About Author](https://github.com/met/subfilter/wiki/About-Author)
     * [My story](https://github.com/met/subfilter/wiki/My-story)
 
 ***
