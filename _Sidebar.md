@@ -3,6 +3,7 @@
 * **Installation**
   * [Install for Chrome](https://chrome.google.com/webstore/detail/subfilter-for-netflix/knglefkdmonaaodmfkipllpnjhoaelmn)
   * [Install for Firefox](https://addons.mozilla.org/cs/firefox/addon/subfilter/)
+  * [Other](https://github.com/met/subfilter/wiki/Other-versions)
 
 ***
 
