@@ -1,4 +1,4 @@
-My name is ***Martin Hassman***, I work in IT, love learning languages and live in Prague, Czech Republic.
+My name is ***Martin Hassman***, I work in IT, love learning languages and live in the Czech Republic, which is country of [John Amos Comenius](https://en.wikipedia.org/wiki/John_Amos_Comenius), father of modern education.
 
 I can speak:
 - 🇨🇿 Czech (native speaker)
