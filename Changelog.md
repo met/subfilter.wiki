@@ -1,6 +1,10 @@
 # Changelog of Subfilter for Netflix
 All notable changes to this project will be documented in this file.
 
+## [future version] - 2021-??-??
+### Added
+- When you press Ctrl key or mouseover subtitles, show hidden words.
+
 ## [[0.4.0](https://github.com/met/subfilter/releases/tag/0.4.0)] - 2021-01-25
 ### Added
 - Filter for Chinese and Japanese (because general filters [don't work well](https://hassmanm.medium.com/different-punctuation-marks-between-english-and-chinese-or-japanese-b6f40db5584e) with them)
