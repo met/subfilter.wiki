@@ -7,7 +7,7 @@ All notable changes to this project will be documented in this file.
 - Introducing different modes of watching
   - *Normal* - default, typical comfortable watching
   - *Pause (before)* - Before every subtitle is video paused. Press 'Space' to continue watching. 
-  - *Pause and reveal (after)* - After every subtitle is video paused and hidden text is revealed. Press 'B' to repeat last subtitle.\n Press 'Space' to continue watching.
+  - *Pause and reveal (after)* - After every subtitle is video paused and hidden text is revealed. Press 'B' to repeat last subtitle. Press 'Space' to continue watching.
   - *Pause, reveal, continue* - After every subtitle is video paused, hidden text is revealed and video continue automatically.
   - *Dialogs only* - Watch only dialogs, skip else.
 
