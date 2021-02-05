@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 ## [future version] - 2021-??-??
 ### Added
 - Pressing Ctrl key or mouseover subtitles, [will reveal hidden words](https://user-images.githubusercontent.com/59498/106468652-8130c700-649e-11eb-8238-ee3089d9ebff.png).
+- Introducing different modes of watching
+  - *Normal* - default, typical comfortable watching
+  - *Pause (before)* - Before every subtitle is video paused. Press 'Space' to continue watching. 
+  - *Pause and reveal (after)* - After every subtitle is video paused and hidden text is revealed. Press 'B' to repeat last subtitle.\n Press 'Space' to continue watching.
+  - *Pause, reveal, continue* - After every subtitle is video paused, hidden text is revealed and video continue automatically.
+  - *Dialogs only* - Watch only dialogs, skip else.
 
 ## [[0.4.0](https://github.com/met/subfilter/releases/tag/0.4.0)] - 2021-01-25
 ### Added
