@@ -10,6 +10,8 @@ All notable changes to this project will be documented in this file.
   - *Pause and reveal (after)* - After every subtitle is video paused and hidden text is revealed. Press 'B' to repeat last subtitle. Press 'Space' to continue watching.
   - *Pause, reveal, continue* - After every subtitle is video paused, hidden text is revealed and video continue automatically.
   - *Dialogs only* - Watch only dialogs, skip else.
+### Removed
+- Download SRT button
 
 ## [[0.4.0](https://github.com/met/subfilter/releases/tag/0.4.0)] - 2021-01-25
 ### Added
