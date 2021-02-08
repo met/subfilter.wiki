@@ -1,17 +1,17 @@
 ### Subfilter for Netflix wiki
 
-* 💻 **Installation**
-  * 👉 ***[Install for Chrome](https://chrome.google.com/webstore/detail/subfilter-for-netflix/knglefkdmonaaodmfkipllpnjhoaelmn)*** 👈
-  * 👉 ***[Install for Firefox](https://addons.mozilla.org/cs/firefox/addon/subfilter/)*** 👈
-  * [Other versions](https://github.com/met/subfilter/wiki/Other-versions)
-
-***
-
-  * 🏠 [Project basics](https://github.com/met/subfilter/wiki)
+  * 🏠 **[Project basics](https://github.com/met/subfilter/wiki)**
     * **[Changelog](https://github.com/met/subfilter/wiki/Changelog)**
     * [Wanted: How can you help](https://github.com/met/subfilter/wiki/Wanted:-How-can-you-help)
     * [About Author](https://github.com/met/subfilter/wiki/About-Author)
     * [My story](https://github.com/met/subfilter/wiki/My-story)
+
+***
+
+* 💻 **Installation**
+  * 👉 ***[Install for Chrome](https://chrome.google.com/webstore/detail/subfilter-for-netflix/knglefkdmonaaodmfkipllpnjhoaelmn)*** 👈
+  * 👉 ***[Install for Firefox](https://addons.mozilla.org/cs/firefox/addon/subfilter/)*** 👈
+  * [Other versions](https://github.com/met/subfilter/wiki/Other-versions)
 
 ***
 * 📰 Instructions for users
