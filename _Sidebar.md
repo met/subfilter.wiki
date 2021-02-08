@@ -19,5 +19,6 @@
   * [Filters](https://github.com/met/subfilter/wiki/Filters)
   * [Custom filters](https://github.com/met/subfilter/wiki/Custom-filters)
   * [Best ways for learning](https://github.com/met/subfilter/wiki/Best-ways-for-learning-with-movies,-series-and-subtitles)
+  * [Keyboard shortcuts](https://github.com/met/subfilter/wiki/Keyboard-shortcuts)
   * [Console commands](https://github.com/met/subfilter/wiki/Console-commands)
 
