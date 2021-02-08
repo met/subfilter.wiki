@@ -1,7 +1,7 @@
 # Changelog of Subfilter for Netflix
 All notable changes to this project will be documented in this file.
 
-## [future version] - 2021-??-??
+## [0.5.0](https://github.com/met/subfilter/releases/tag/v0.5.0) - 2021-02-08
 ### Added
 - Pressing Ctrl key or mouseover subtitles, [will reveal hidden words](https://user-images.githubusercontent.com/59498/106468652-8130c700-649e-11eb-8238-ee3089d9ebff.png).
 - Introducing different modes of watching
