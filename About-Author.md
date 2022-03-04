@@ -6,6 +6,7 @@ I can speak:
 - 🇪🇸 Spanish
 
 I understand a little:
+- DE German
 - 🇫🇷 French
 - 🇵🇱 Polish
 - 🇻🇳 Vietnamese
