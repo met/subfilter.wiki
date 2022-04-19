@@ -1,3 +1,0 @@
-Novy soubor
-
-nejaky obsah
