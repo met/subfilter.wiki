@@ -3,7 +3,7 @@ My name is ***Martin Hassman***, I work in IT, love learning languages and live 
 I can speak:
 - 🇨🇿 Czech (native speaker)
 - 🇬🇧 English
-- 🇪🇸 Spanish
+- 🇪🇸 Spanish 
 
 I understand a little:
 - DE German
