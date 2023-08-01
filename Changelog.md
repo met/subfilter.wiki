@@ -1,6 +1,11 @@
 # Changelog of Subfilter for Netflix
 All notable changes to this project will be documented in this file.
 
+## [[0.5.2](https://github.com/met/subfilter/releases/tag/v0.5.2)] - 2023-08-01
+### Fixed
+- Fix for recent changes in Netflix UI.
+- Migrated to Manifest v3
+
 ## [[0.5.1](https://github.com/met/subfilter/releases/tag/v0.5.1)] - 2021-11-22
 ### Fixed
 - Fix for recent changes in Netflix UI.
